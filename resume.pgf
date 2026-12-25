@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">MyPortfolio<span>.</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html" class="active">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="page-container">
+    <div class="page-heading">
+        <p class="section-label">MY PROFESSIONAL PROFILE</p>
+        <h1>My Resume</h1>
+        <p>A summary of my education, skills and experience.</p>
+    </div>
+
+    <section class="content-card">
+        <h2>Career Objective</h2>
+        <p>
+            To obtain an opportunity where I can apply my knowledge,
+            improve my technical skills and contribute to the growth
+            of an organization while developing my professional career.
+        </p>
+    </section>
+
+    <section class="content-card">
+        <h2>Educational Qualification</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Percentage</th>
+                </tr>
+                <tr>
+                    <td>Degree</td>
+                    <td>[College Name]</td>
+                    <td>[Year]</td>
+                    <td>[Percentage]</td>
+                </tr>
+                <tr>
+                    <td>PUC / 12th</td>
+                    <td>[College Name]</td>
+                    <td>[Year]</td>
+                    <td>[Percentage]</td>
+                </tr>
+                <tr>
+                    <td>SSLC / 10th</td>
+                    <td>[School Name]</td>
+                    <td>[Year]</td>
+                    <td>[Percentage]</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section class="content-card">
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>C Programming</span>
+            <span>MS Office</span>
+        </div>
+    </section>
+
+    <section class="content-card">
+        <h2>Projects</h2>
+        <h3>Academic Project</h3>
+        <p>
+            <strong>Project Name:</strong> [Your Project Name]
+        </p>
+        <p>
+            <strong>Description:</strong> [Write a short description
+            of your project and the technologies used.]
+        </p>
+    </section>
+
+    <section class="content-card">
+        <h2>Strengths</h2>
+        <ul class="details-list">
+            <li>Quick learner</li>
+            <li>Positive attitude</li>
+            <li>Teamwork and collaboration</li>
+            <li>Problem-solving ability</li>
+            <li>Time management</li>
+        </ul>
+    </section>
+
+    <section class="content-card">
+        <h2>Declaration</h2>
+        <p>
+            I hereby declare that the information provided above
+            is true and correct to the best of my knowledge.
+        </p>
+        <p class="signature">Signature: [Your Name]</p>
+    </section>
+
+    <button class="btn print-btn" onclick="window.print()">
+        Print / Save as PDF
+    </button>
+</main>
+
+<footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
